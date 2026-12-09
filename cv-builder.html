@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="favicon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<script>try{if(localStorage.getItem('jj-theme')==='light')document.documentElement.setAttribute('data-theme','light')}catch(e){}</script>
+<title>Free UK CV Builder | Joyal Johnson</title>
+<meta name="description" content="A free UK CV builder. Fill in your details, follow the UK guidance as you go, and download your CV as a Word document and a PDF. Everything stays in your browser.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Carlito:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0e0f16;--text:#e9e9ed;--muted:rgba(233,233,237,.66);--faint:rgba(233,233,237,.5);--card:#161826;--card-2:#1c1e2e;--line:rgba(233,233,237,.1);--line-strong:rgba(233,233,237,.2);--field:#10111a;--accent:#9184d9;--accent-soft:#d2cefd;--accent-rgb:145,132,217;--btn:#6553c2;--warn:#f0c674;--canvas:#0a0b11}
+:root[data-theme="light"]{--bg:#f6f5fb;--text:#1b1a22;--muted:rgba(27,26,34,.72);--faint:rgba(27,26,34,.58);--card:#ffffff;--card-2:#f3f2f9;--line:rgba(27,26,34,.1);--line-strong:rgba(27,26,34,.22);--field:#ffffff;--accent:#6d5cc4;--accent-soft:#54459e;--accent-rgb:109,92,196;--btn:#5a4ab3;--warn:#8a5a00;--canvas:#e9e7f2}
+h1,h2,h3{text-wrap:balance}p,li{text-wrap:pretty}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);font-family:Inter,system-ui,sans-serif;color:var(--text)}
+a{color:var(--accent);text-underline-offset:3px}
+header{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;padding:16.8px 44px;background:rgba(22,24,38,.82);backdrop-filter:blur(14px);border-bottom:1px solid rgba(233,233,237,.08)}
+header a.back{color:rgba(233,233,237,.7);text-decoration:none;font-size:13.5px}
+header a.back:hover{color:#e9e9ed}
+header .brand{font-weight:500;font-size:15px;letter-spacing:-.01em;color:#e9e9ed;text-decoration:none}
+@media (max-width:600px){header{padding:14px 16px}}
+
+.intro{max-width:1320px;margin:0 auto;padding:48px 44px 28px}
+.intro h1{margin:0 0 14px;font-size:36px;line-height:1.2;letter-spacing:-.03em;font-weight:500}
+.intro .lede{margin:0;max-width:680px;font-size:16.5px;line-height:1.6;color:var(--muted)}
+.rules{margin-top:24px;padding:18px 20px;border-radius:10px;background:var(--card);border:1px solid var(--line);max-width:880px}
+.rules h2{margin:0 0 10px;font-size:15px;font-weight:600}
+.rules ul{margin:0;padding-left:18px;font-size:14px;line-height:1.6;color:var(--muted)}
+.privacy{display:flex;gap:10px;align-items:flex-start;margin-top:16px;font-size:13.5px;line-height:1.55;color:var(--muted);max-width:880px}
+.privacy svg{flex:none;margin-top:2px;color:var(--accent)}
+
+.app{max-width:1320px;margin:0 auto;padding:0 44px 96px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;align-items:start}
+@media (max-width:1040px){.app{grid-template-columns:minmax(0,1fr);padding:0 16px 120px}.intro{padding:32px 16px 20px}.intro h1{font-size:28px}}
+
+/* form */
+.toolbar{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:16px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font:inherit;font-size:14px;font-weight:500;padding:10px 16px;border-radius:8px;border:1px solid var(--line-strong);background:transparent;color:var(--text);cursor:pointer;text-decoration:none;min-height:40px}
+.btn:hover{border-color:var(--accent)}
+.btn.primary{background:var(--btn);border-color:var(--btn);color:#fff}
+.btn.primary:hover{filter:brightness(1.08)}
+.btn.small{font-size:13px;padding:7px 12px;min-height:34px}
+.btn.ghost{border-color:transparent;color:var(--muted)}
+.btn.ghost:hover{color:var(--text);border-color:var(--line-strong)}
+.btn:disabled{opacity:.6;cursor:progress}
+.btn:focus-visible,.field input:focus-visible,.field textarea:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+.sec{border-radius:10px;background:var(--card);border:1px solid var(--line);margin-bottom:12px}
+.sec>summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 18px;font-size:15.5px;font-weight:500}
+.sec>summary::-webkit-details-marker{display:none}
+.sec>summary .meta{font-size:12.5px;font-weight:400;color:var(--faint);white-space:nowrap}
+.sec>summary .chev{transition:transform .2s ease;color:var(--faint);flex:none}
+.sec[open]>summary .chev{transform:rotate(180deg)}
+.sec .body{padding:0 18px 18px}
+.tip{margin:0 0 16px;padding:12px 14px;border-radius:8px;background:rgba(var(--accent-rgb),.09);border-left:3px solid var(--accent);font-size:13.5px;line-height:1.55;color:var(--muted)}
+.tip b{color:var(--text);font-weight:600}
+
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:12px 14px}
+.grid2 .full{grid-column:1/-1}
+@media (max-width:560px){.grid2{grid-template-columns:1fr}}
+.field{display:flex;flex-direction:column;gap:6px}
+.field label{font-size:13px;font-weight:500;color:var(--muted)}
+.field label .opt{font-weight:400;color:var(--faint)}
+.field input,.field textarea{font:inherit;font-size:14.5px;color:var(--text);background:var(--field);border:1px solid var(--line-strong);border-radius:7px;padding:10px 12px;width:100%}
+.field textarea{resize:vertical;min-height:84px;line-height:1.5}
+.field input::placeholder,.field textarea::placeholder{color:var(--faint);opacity:.8}
+.hint{font-size:12.5px;line-height:1.45;color:var(--faint)}
+.warn{font-size:12.5px;line-height:1.45;color:var(--warn)}
+.warn:empty{display:none}
+
+.item{border:1px solid var(--line);border-radius:9px;padding:14px;margin-bottom:12px;background:var(--card-2)}
+.item-head{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:12px}
+.item-head .n{font-size:13px;font-weight:600;color:var(--muted)}
+.item-head .acts{display:flex;gap:4px}
+.icon-btn{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:7px;border:1px solid transparent;background:transparent;color:var(--muted);cursor:pointer}
+.icon-btn:hover{border-color:var(--line-strong);color:var(--text)}
+.icon-btn:disabled{opacity:.35;cursor:default;border-color:transparent}
+.icon-btn:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
+
+/* preview */
+.preview-col{position:sticky;top:84px}
+@media (max-width:1040px){.preview-col{position:static}}
+.preview-head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;margin-bottom:12px}
+.preview-head h2{margin:0;font-size:15.5px;font-weight:500}
+.pages{font-size:13px;color:var(--muted)}
+.pages.over{color:var(--warn)}
+.stage{background:var(--canvas);border:1px solid var(--line);border-radius:10px;padding:18px;overflow:hidden}
+@media (min-width:1041px){.stage{max-height:calc(100vh - 230px);overflow-y:auto}}
+.paper-wrap{position:relative;margin:0 auto}
+.paper{position:absolute;top:0;left:0;transform-origin:top left;width:210mm;min-height:297mm;padding:15mm;background:#fff;color:#000;box-shadow:0 6px 24px rgba(0,0,0,.25);font-family:Carlito,Calibri,"Segoe UI",Arial,sans-serif;font-size:10.5pt;line-height:1.34}
+.paper .pb{position:absolute;left:0;right:0;border-top:1px dashed #9a9a9a;pointer-events:none}
+.paper .pb span{position:absolute;right:6mm;top:-9pt;font:9pt Inter,system-ui,sans-serif;color:#777;background:#fff;padding:0 4pt}
+.paper p{margin:0}
+.p-name{font-size:18pt;font-weight:700;text-align:center;line-height:1.22;margin-bottom:2pt!important}
+.p-contact{text-align:center;margin-bottom:4pt!important}
+.p-h{font-size:11.5pt;font-weight:700;line-height:1.22;border-bottom:.75pt solid #000;padding-bottom:1pt;margin:10pt 0 4pt!important}
+.p-para{margin-bottom:3pt!important}
+.p-para.j{text-align:justify}
+.p-entry{display:flex;justify-content:space-between;gap:12pt;font-weight:700;line-height:1.22;margin:6pt 0 2pt!important}
+.p-entry .r{white-space:nowrap}
+.p-bullet{position:relative;padding-left:36pt;margin-bottom:2pt!important}
+.p-bullet::before{content:"\25CF";position:absolute;left:18pt;font-size:7pt;top:.2em}
+.paper a{color:#0563c1}
+.empty-msg{color:#888;text-align:center;margin-top:40mm!important;font-family:Inter,system-ui,sans-serif;font-size:11pt}
+
+.checks{margin-top:14px;font-size:13px;line-height:1.55;color:var(--muted)}
+.checks summary{cursor:pointer;font-weight:500;color:var(--text)}
+.checks ul{margin:8px 0 0;padding-left:18px}
+.status{min-height:20px;margin-top:10px;font-size:13px;color:var(--muted)}
+
+.mobile-bar{display:none}
+@media (max-width:1040px){
+  .mobile-bar{display:flex;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:30;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:rgba(22,24,38,.94);backdrop-filter:blur(12px);border-top:1px solid rgba(233,233,237,.1)}
+  .mobile-bar .btn{flex:1;padding:10px 8px}
+  :root[data-theme="light"] .mobile-bar{background:rgba(255,255,255,.95);border-top-color:rgba(27,26,34,.1)}
+}
+footer{padding:32px 44px;border-top:1px solid var(--line);text-align:center;font-size:12px;color:var(--faint)}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);border:0}
+</style>
+<link rel="stylesheet" href="assets/css/theme.css">
+</head>
+<body>
+<header>
+  <a class="back" href="/">&larr; Home</a>
+  <div class="hdr-r"><a class="brand" href="/">Joyal Johnson</a><button type="button" id="theme-toggle" class="theme-btn" title="Toggle dark / light mode" aria-label="Toggle dark or light mode" aria-pressed="false"></button></div>
+</header>
+
+<section class="intro">
+  <h1>Free UK CV builder</h1>
+  <p class="lede">Fill in your details with UK guidance beside every section, watch your CV take shape, and download it as an editable Word document and a PDF.</p>
+  <div class="rules">
+    <h2>UK CV rules this builder follows</h2>
+    <ul>
+      <li>Two pages at most; one is fine early in your career.</li>
+      <li>No photo, date of birth, age, marital status, nationality or full address.</li>
+      <li>UK spelling (optimise, organise, programme) and most recent first in every section.</li>
+      <li>Tailor the profile, skills and top bullets to each job advert, reusing its keywords.</li>
+      <li>Optional sections you leave empty are left out of your CV automatically.</li>
+    </ul>
+  </div>
+  <p class="privacy"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg><span>Your details never leave your device. Nothing is uploaded; your draft is saved only in this browser so you can come back to it.</span></p>
+</section>
+
+<main class="app">
+  <div>
+    <div class="toolbar">
+      <button type="button" class="btn small" id="btn-example">Load an example</button>
+      <button type="button" class="btn small ghost" id="btn-clear">Start over</button>
+    </div>
+    <form id="cv-form" autocomplete="on" novalidate></form>
+  </div>
+
+  <div class="preview-col" id="preview">
+    <div class="preview-head">
+      <h2>Preview</h2>
+      <span class="pages" id="pages" aria-live="polite"></span>
+    </div>
+    <div class="toolbar">
+      <button type="button" class="btn primary" data-dl="pdf">Download PDF</button>
+      <button type="button" class="btn" data-dl="docx">Download Word</button>
+    </div>
+    <div class="stage" id="stage"><div class="paper-wrap" id="paper-wrap"><div class="paper" id="paper" aria-label="CV preview"></div></div></div>
+    <div class="status" id="status" role="status" aria-live="polite"></div>
+    <details class="checks">
+      <summary>Final checks before you send it</summary>
+      <ul>
+        <li>Spell-check in English (UK).</li>
+        <li>Use one date format throughout, e.g. Jan 2025 – Jun 2026.</li>
+        <li>Be consistent with full stops at the end of bullets.</li>
+        <li>Open the PDF and check the layout before sending.</li>
+        <li>Don't list referees or write "References available on request"; UK employers ask at offer stage.</li>
+      </ul>
+    </details>
+  </div>
+</main>
+
+<div class="mobile-bar">
+  <a class="btn" href="#preview">Preview</a>
+  <button type="button" class="btn primary" data-dl="pdf">PDF</button>
+  <button type="button" class="btn" data-dl="docx">Word</button>
+</div>
+
+<footer>&copy; 2026 Joyal Johnson &middot; Built from a UK CV template. Free to use.</footer>
+
+<script src="assets/js/theme.js"></script>
+<script src="assets/js/cv-builder.js"></script>
+</body>
+</html>
