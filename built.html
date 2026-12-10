@@ -20,9 +20,9 @@
 .case .table-wrap{background:#12131d}
 .case-num{font:600 12px ui-monospace,Menlo,monospace;letter-spacing:.08em;color:#d2cefd;margin-bottom:10px}
 .case h2{margin:0 0 6px}
-.case-sub{margin:0 0 22px;font-size:17px;color:rgba(233,233,237,.6)}
+.case-sub{margin:0 0 22px;font-size:17px;color:rgba(233,233,237,.64)}
 .callout.result{margin:0 0 24px;background:#1f2133;border-left:3px solid #9184d9}
-p.role{font-size:14.5px;color:rgba(233,233,237,.55);margin-top:8px}
+p.role{font-size:14.5px;color:rgba(233,233,237,.64);margin-top:8px}
 .toc{list-style:none;padding:0;margin:0 0 8px}
 .toc li{margin:0}
 .toc a{display:flex;gap:14px;padding:9px 0;text-decoration:none;color:rgba(233,233,237,.75);border-bottom:1px solid rgba(233,233,237,.06);font-size:15px}
@@ -31,7 +31,7 @@ p.role{font-size:14.5px;color:rgba(233,233,237,.55);margin-top:8px}
 :root[data-theme="light"] .case{background:#ffffff;border-color:#ddd7ec}
 :root[data-theme="light"] .case .table-wrap{background:#faf9fd}
 :root[data-theme="light"] .case-num,:root[data-theme="light"] .toc a span{color:#54459e}
-:root[data-theme="light"] .case-sub,:root[data-theme="light"] p.role{color:rgba(27,26,34,.6)}
+:root[data-theme="light"] .case-sub,:root[data-theme="light"] p.role{color:rgba(27,26,34,.64)}
 :root[data-theme="light"] .toc a{color:rgba(27,26,34,.75);border-color:rgba(27,26,34,.08)}
 :root[data-theme="light"] .toc a:hover{color:#1b1a22}
 :root[data-theme="light"] .callout.result{border-left-color:#6d5cc4;background:#f4f2fb}
@@ -41,7 +41,7 @@ p.role{font-size:14.5px;color:rgba(233,233,237,.55);margin-top:8px}
 .case-card:hover,.case-card:focus-visible{border-color:rgba(145,132,217,.55);transform:translateY(-2px);outline:none}
 .cc-num{font:600 12px ui-monospace,Menlo,monospace;letter-spacing:.08em;color:#d2cefd}
 .cc-title{font-size:18px;font-weight:500;color:#fff;letter-spacing:-.01em;line-height:1.3}
-.cc-sub{font-size:14px;line-height:1.5;color:rgba(233,233,237,.6);flex:1}
+.cc-sub{font-size:14px;line-height:1.5;color:rgba(233,233,237,.64);flex:1}
 .cc-more{font-size:13px;font-weight:500;color:#9184d9;margin-top:6px}
 #case-dialog{width:min(820px,calc(100vw - 48px));max-height:calc(100vh - 64px);padding:0;border:1px solid rgba(233,233,237,.12);border-radius:14px;background:#0e0f16;color:#e9e9ed;overflow:auto}
 #case-dialog::backdrop{background:rgba(5,6,12,.72);backdrop-filter:blur(4px)}
@@ -54,11 +54,12 @@ body.dlg-open{overflow:hidden}
 :root[data-theme="light"] .case-card:hover{border-color:#b3a5e8}
 :root[data-theme="light"] .cc-num{color:#54459e}
 :root[data-theme="light"] .cc-title{color:#1b1a22}
-:root[data-theme="light"] .cc-sub{color:rgba(27,26,34,.6)}
+:root[data-theme="light"] .cc-sub{color:rgba(27,26,34,.64)}
 :root[data-theme="light"] .cc-more{color:#6d5cc4}
 :root[data-theme="light"] #case-dialog{background:#f6f5fb;color:#1b1a22;border-color:#ddd7ec}
 :root[data-theme="light"] #case-dialog::backdrop{background:rgba(27,26,34,.45)}
 :root[data-theme="light"] .dlg-close{background:#fff;color:#1b1a22;border-color:#ddd7ec}
+.wrap{max-width:760px}
 </style>
 <link rel="stylesheet" href="assets/css/theme.css">
 </head>
@@ -69,7 +70,7 @@ body.dlg-open{overflow:hidden}
 </header>
 
 <div class="wrap">
-<article>
+<article role="main">
   <div class="eyebrow">Email &amp; CRM</div>
   <h1>What I've built</h1>
   <p class="lede">Klaviyo segmentation, flow architecture and flow logic for eleven DTC and e-commerce brands.</p>

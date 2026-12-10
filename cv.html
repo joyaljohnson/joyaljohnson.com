@@ -55,8 +55,8 @@ a{color:inherit;text-decoration:none}
 [style*="align-items:baseline;gap:10px"] > .pill{display:inline-block;min-width:108px;box-sizing:border-box;text-align:center;flex:none}
 .pill{font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--accent-soft);border:1px solid rgba(var(--accent-rgb),.4);border-radius:4px;padding:2.8px 7px;white-space:nowrap}
 .skill-card{padding:20px;border-radius:8px;background:var(--card);box-shadow:0 0 0 1px var(--card-border);display:flex;flex-direction:column;gap:8px}
-.skill-card h4{margin:0;font-size:13px;letter-spacing:.02em;color:rgba(var(--text-rgb),.85)}
-.skill-card p{margin:0;font-size:13px;line-height:1.6;color:rgba(var(--text-rgb),.55)}
+.skill-card h3{margin:0;font-size:13px;letter-spacing:.02em;color:rgba(var(--text-rgb),.85)}
+.skill-card p{margin:0;font-size:13px;line-height:1.6;color:rgba(var(--text-rgb),.64)}
 
 @media (max-width:860px){
   [style*="grid-template-columns:1fr 1.35fr"],
@@ -85,6 +85,7 @@ a{color:inherit;text-decoration:none}
   .pill{color:#333;border-color:#999}
   section{break-inside:avoid}
 }
+@media (prefers-reduced-motion:reduce){.rv{animation:none}}
 </style>
 </head>
 <body>
@@ -92,22 +93,23 @@ a{color:inherit;text-decoration:none}
 <div class="card" style="color:var(--text)">
 
 <div class="no-print" style="position:sticky;top:0;z-index:9;display:flex;align-items:center;justify-content:space-between;padding:16.8px 44px;background:rgba(var(--panel-rgb),.82);backdrop-filter:blur(14px);border-bottom:1px solid rgba(var(--text-rgb),.08)">
-<div style="display:flex;align-items:baseline;gap:10px"><span style="font-weight:500;font-size:15px;letter-spacing:-.01em;color:var(--text)">Joyal Johnson</span><span style="font-size:12px;color:rgba(var(--text-rgb),.45)">/ CV</span></div>
+<div style="display:flex;align-items:baseline;gap:10px"><span style="font-weight:500;font-size:15px;letter-spacing:-.01em;color:var(--text)">Joyal Johnson</span><span style="font-size:12px;color:rgba(var(--text-rgb),.64)">/ CV</span></div>
 <div style="display:flex;align-items:center;gap:12px;font-size:13.5px;color:rgba(var(--text-rgb),.7)">
 <button type="button" id="theme-toggle" class="a11y-btn" title="Toggle dark / light mode" aria-label="Toggle dark or light mode" aria-pressed="false" style="width:30px;height:30px;font-size:14px"><svg class="ico" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
 </div>
 </div>
 
+<main>
 <div style="position:relative;overflow:hidden;padding:96px 44px 48px;background:radial-gradient(620px 420px at 22% 20%,rgba(var(--accent-rgb),.16),transparent 70%)">
 <div style="max-width:1150px;margin:0 auto;display:grid;grid-template-columns:1fr 1.35fr;gap:48px;align-items:center">
 <div style="aspect-ratio:4/5;max-width:280px;border-radius:8px;overflow:hidden;background:var(--card)"><img src="assets/images/joyal-johnson.png" alt="Joyal Johnson" style="width:100%;height:100%;object-fit:cover;display:block"></div>
 <div>
 <h1 style="margin:0 0 6px;font-size:clamp(1.8rem, 1rem + 2.6vw, 2.8rem);line-height:1.15;letter-spacing:-.02em;font-weight:500">Joyal Johnson</h1>
 <p style="margin:0 0 18px;font-size:17px;color:rgba(var(--text-rgb),.65)">CRM &amp; Lifecycle Marketing Specialist, Klaviyo Master Certified</p>
-<p style="margin:0 0 22px;font-size:14.5px;line-height:1.7;color:rgba(var(--text-rgb),.6);max-width:560px">Over five years' experience driving e-commerce growth and brand equity through integrated multi-channel campaigns. Deep expertise in email marketing, CRM, lifecycle automation, segmentation and deliverability, with a proven record managing full campaign lifecycles, from strategy through A/B testing and optimisation, across Shopify ecosystems.</p>
+<p style="margin:0 0 22px;font-size:14.5px;line-height:1.7;color:rgba(var(--text-rgb),.64);max-width:560px">Over five years' experience driving e-commerce growth and brand equity through integrated multi-channel campaigns. Deep expertise in email marketing, CRM, lifecycle automation, segmentation and deliverability, with a proven record managing full campaign lifecycles, from strategy through A/B testing and optimisation, across Shopify ecosystems.</p>
 <div style="display:flex;flex-wrap:wrap;gap:16px;font-size:13.5px;color:rgba(var(--text-rgb),.7)">
 <a href="https://www.linkedin.com/in/jo11/" target="_blank" rel="noopener" style="text-decoration:none;color:inherit">linkedin.com/in/jo11</a>
-<span style="color:rgba(var(--text-rgb),.25)">·</span>
+<span style="color:rgba(var(--text-rgb),.64)">·</span>
 <span>Glasgow, Scotland</span>
 </div>
 </div>
@@ -115,12 +117,12 @@ a{color:inherit;text-decoration:none}
 </div>
 
 <section class="rv" style="padding:64px 44px;border-top:1px solid rgba(var(--text-rgb),.06)">
-<h6 style="margin:0 0 22.4px;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:rgba(var(--text-rgb),.4)">Experience</h6>
+<h2 style="margin:0 0 22.4px;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:rgba(var(--text-rgb),.64)">Experience</h2>
 
 <div class="role">
 <div class="role-head" style="display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap">
-<div><span style="font-size:18px;font-weight:500">Marketing &amp; Content Placement</span><span class="role-sep" style="color:rgba(var(--text-rgb),.45)"> · </span><span class="role-co" style="color:rgba(var(--text-rgb),.45)">Mackenzie &amp; George</span></div>
-<span style="font-size:13px;color:rgba(var(--text-rgb),.45);white-space:nowrap">May 2026 – Jul 2026</span>
+<div><span style="font-size:18px;font-weight:500">Marketing &amp; Content Placement</span><span class="role-sep" style="color:rgba(var(--text-rgb),.64)"> · </span><span class="role-co" style="color:rgba(var(--text-rgb),.64)">Mackenzie &amp; George</span></div>
+<span style="font-size:13px;color:rgba(var(--text-rgb),.64);white-space:nowrap">May 2026 – Jul 2026</span>
 </div>
 <ul>
 <li>Produced 137+ content assets (posts, Stories, Reels) across an equestrian and country-show event calendar and product launches, lifting posting frequency by 52% and driving engagement up 130–420% across channels.</li>
@@ -134,8 +136,8 @@ a{color:inherit;text-decoration:none}
 
 <div class="role">
 <div class="role-head" style="display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap">
-<div><span style="font-size:18px;font-weight:500">Email Marketing Coordinator</span><span class="role-sep" style="color:rgba(var(--text-rgb),.45)"> · </span><span class="role-co" style="color:rgba(var(--text-rgb),.45)">Gosh Digital</span></div>
-<span style="font-size:13px;color:rgba(var(--text-rgb),.45);white-space:nowrap">Aug 2021 – Present</span>
+<div><span style="font-size:18px;font-weight:500">Email Marketing Coordinator</span><span class="role-sep" style="color:rgba(var(--text-rgb),.64)"> · </span><span class="role-co" style="color:rgba(var(--text-rgb),.64)">Gosh Digital</span></div>
+<span style="font-size:13px;color:rgba(var(--text-rgb),.64);white-space:nowrap">Aug 2021 – Present</span>
 </div>
 <ul>
 <li>Onboarded 20+ clients, implementing automation and campaign enhancements that delivered 20–40% uplift in engagement and 200–300% increase in conversion rates.</li>
@@ -149,8 +151,8 @@ a{color:inherit;text-decoration:none}
 
 <div class="role">
 <div class="role-head" style="display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap">
-<div><span style="font-size:18px;font-weight:500">Email Marketing Associate</span><span class="role-sep" style="color:rgba(var(--text-rgb),.45)"> · </span><span class="role-co" style="color:rgba(var(--text-rgb),.45)">Gosh Digital</span></div>
-<span style="font-size:13px;color:rgba(var(--text-rgb),.45);white-space:nowrap">Feb 2021 – Aug 2021</span>
+<div><span style="font-size:18px;font-weight:500">Email Marketing Associate</span><span class="role-sep" style="color:rgba(var(--text-rgb),.64)"> · </span><span class="role-co" style="color:rgba(var(--text-rgb),.64)">Gosh Digital</span></div>
+<span style="font-size:13px;color:rgba(var(--text-rgb),.64);white-space:nowrap">Feb 2021 – Aug 2021</span>
 </div>
 <ul>
 <li>Earned Certified Klaviyo Master status, deepening expertise in lifecycle automations, flows, segmentation, and campaign execution.</li>
@@ -161,34 +163,34 @@ a{color:inherit;text-decoration:none}
 </section>
 
 <section class="rv" style="padding:64px 44px;background:linear-gradient(180deg,var(--grad-top),var(--panel));border-top:1px solid rgba(var(--text-rgb),.06)">
-<h6 style="margin:0 0 22.4px;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:rgba(var(--text-rgb),.4)">Skills &amp; systems</h6>
+<h2 style="margin:0 0 22.4px;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:rgba(var(--text-rgb),.64)">Skills &amp; systems</h2>
 <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:16px">
-<div class="skill-card"><h4>Email Marketing &amp; CRM</h4><p>Klaviyo (Master Certified), Mailchimp, Lifecycle Automation, Segmentation, A/B Testing, Deliverability, Compliance</p></div>
-<div class="skill-card"><h4>E-commerce &amp; Funnels</h4><p>Shopify, ClickFunnels, GoHighLevel, Google My Business</p></div>
-<div class="skill-card"><h4>Digital Marketing</h4><p>Social Media Management, SEO Fundamentals, CRO, Content Creation, UI/UX Design, Website Development</p></div>
-<div class="skill-card"><h4>Analytics &amp; Tools</h4><p>Google Analytics, Meta Business Suite, Canva, Adobe Creative Suite, WIX, CRM Systems</p></div>
-<div class="skill-card"><h4>AI Platforms</h4><p>Claude, ChatGPT, Gemini, Grok, Perplexity, NotebookLM</p></div>
-<div class="skill-card"><h4>Core Competencies</h4><p>Data-Driven Decision Making, Campaign Strategy, Stakeholder Communication, Project Management, Team Collaboration, Time Management</p></div>
+<div class="skill-card"><h3>Email Marketing &amp; CRM</h3><p>Klaviyo (Master Certified), Mailchimp, Lifecycle Automation, Segmentation, A/B Testing, Deliverability, Compliance</p></div>
+<div class="skill-card"><h3>E-commerce &amp; Funnels</h3><p>Shopify, ClickFunnels, GoHighLevel, Google My Business</p></div>
+<div class="skill-card"><h3>Digital Marketing</h3><p>Social Media Management, SEO Fundamentals, CRO, Content Creation, UI/UX Design, Website Development</p></div>
+<div class="skill-card"><h3>Analytics &amp; Tools</h3><p>Google Analytics, Meta Business Suite, Canva, Adobe Creative Suite, WIX, CRM Systems</p></div>
+<div class="skill-card"><h3>AI Platforms</h3><p>Claude, ChatGPT, Gemini, Grok, Perplexity, NotebookLM</p></div>
+<div class="skill-card"><h3>Core Competencies</h3><p>Data-Driven Decision Making, Campaign Strategy, Stakeholder Communication, Project Management, Team Collaboration, Time Management</p></div>
 </div>
 </section>
 
 <section class="rv" style="padding:64px 44px;border-top:1px solid rgba(var(--text-rgb),.06)">
 <div style="display:grid;grid-template-columns:1fr 1fr;gap:56px">
 <div>
-<h6 style="margin:0 0 22.4px;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:rgba(var(--text-rgb),.4)">Education</h6>
+<h2 style="margin:0 0 22.4px;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:rgba(var(--text-rgb),.64)">Education</h2>
 <div class="role" style="padding-top:0">
 <div style="font-size:16px;font-weight:500">MSc Digital Marketing, Distinction</div>
-<div style="font-size:13px;color:rgba(var(--text-rgb),.5);margin:2px 0 6px">University of the West of Scotland, Paisley, Scotland</div>
-<div style="font-size:12.5px;color:rgba(var(--text-rgb),.4)">Sep 2025 – Sep 2026</div>
+<div style="font-size:13px;color:rgba(var(--text-rgb),.64);margin:2px 0 6px">University of the West of Scotland, Paisley, Scotland</div>
+<div style="font-size:12.5px;color:rgba(var(--text-rgb),.64)">Sep 2025 – Sep 2026</div>
 </div>
 <div class="role">
 <div style="font-size:16px;font-weight:500">B.Tech in Electronics and Communication Engineering</div>
-<div style="font-size:13px;color:rgba(var(--text-rgb),.5);margin:2px 0 6px">SCMS School of Engineering and Technology, India</div>
-<div style="font-size:12.5px;color:rgba(var(--text-rgb),.4)">Aug 2016 – May 2020</div>
+<div style="font-size:13px;color:rgba(var(--text-rgb),.64);margin:2px 0 6px">SCMS School of Engineering and Technology, India</div>
+<div style="font-size:12.5px;color:rgba(var(--text-rgb),.64)">Aug 2016 – May 2020</div>
 </div>
 </div>
 <div>
-<h6 style="margin:0 0 22.4px;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:rgba(var(--text-rgb),.4)">Professional qualifications</h6>
+<h2 style="margin:0 0 22.4px;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:rgba(var(--text-rgb),.64)">Professional qualifications</h2>
 <div style="display:flex;flex-direction:column;gap:14px">
 <div style="display:flex;align-items:baseline;gap:10px"><span class="pill">Certified</span><span style="font-size:14.5px">Certified Klaviyo Master, Klaviyo</span></div>
 <div style="display:flex;align-items:baseline;gap:10px"><span class="pill">Certified</span><span style="font-size:14.5px"><a href="https://www.coursera.org/account/accomplishments/specialization/LTET3KC4FPFQ" target="_blank" rel="noopener">Google Digital Marketing and E&#8209;Commerce Professional Certificate</a>, Google</span></div>
@@ -203,7 +205,7 @@ a{color:inherit;text-decoration:none}
 </section>
 
 <section class="rv" style="padding:64px 44px;border-top:1px solid rgba(var(--text-rgb),.06)">
-<h6 style="margin:0 0 22.4px;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:rgba(var(--text-rgb),.4)">Portfolio &amp; academic work</h6>
+<h2 style="margin:0 0 22.4px;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:rgba(var(--text-rgb),.64)">Portfolio &amp; academic work</h2>
 <div style="display:grid;grid-template-columns:repeat(2,1fr);gap:16px;font-size:14.5px;line-height:1.7;color:rgba(var(--text-rgb),.65)">
 <div><strong style="color:var(--text);font-weight:500">Personal website</strong><br><a href="https://joyaljohnson.com" target="_blank" rel="noopener">joyaljohnson.com</a></div>
 <div><strong style="color:var(--text);font-weight:500">Photography &amp; creative</strong><br><a href="https://instagram.com/ig.callmejo" target="_blank" rel="noopener">instagram.com/ig.callmejo</a> · <a href="https://behance.net/joyal11" target="_blank" rel="noopener">behance.net/joyal11</a></div>
@@ -212,30 +214,30 @@ a{color:inherit;text-decoration:none}
 </section>
 
 <section class="rv" style="padding:64px 44px;border-top:1px solid rgba(var(--text-rgb),.06)">
-<h6 style="margin:0 0 22.4px;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:rgba(var(--text-rgb),.4)">Leadership &amp; volunteering</h6>
-<div style="display:grid;grid-template-columns:repeat(2,1fr);gap:10px 32px;font-size:14px;line-height:1.7;color:rgba(var(--text-rgb),.6)">
-<div><span style="color:var(--text)">Student Buddy</span>, Career Service Team, UWS <span style="color:rgba(var(--text-rgb),.4);white-space:nowrap">(Jan 2026 – Jul 2026)</span></div>
-<div><span style="color:var(--text)">Content Volunteer</span>, Renfrewshire Council, Paisley Christmas Lights On <span style="color:rgba(var(--text-rgb),.4);white-space:nowrap">(Dec 2025)</span></div>
-<div><span style="color:var(--text)">Media Team Coordinator</span>, KCYM Moozhikulam Forane <span style="color:rgba(var(--text-rgb),.4);white-space:nowrap">(Dec 2024 – Present)</span></div>
-<div><span style="color:var(--text)">Media Team Coordinator</span>, KCYM Ayroor Unit <span style="color:rgba(var(--text-rgb),.4);white-space:nowrap">(Aug 2023 – Dec 2025)</span></div>
-<div><span style="color:var(--text)">Media Team Member</span>, St. Antony's Church Ayroor <span style="color:rgba(var(--text-rgb),.4);white-space:nowrap">(Nov 2020 – Present)</span></div>
-<div><span style="color:var(--text)">Chairperson</span>, IEEE Student Branch, SSET <span style="color:rgba(var(--text-rgb),.4);white-space:nowrap">(Feb 2019 – Mar 2020)</span></div>
-<div><span style="color:var(--text)">Technical Head</span>, EXPLORA Association, ECE Dept, SSET <span style="color:rgba(var(--text-rgb),.4);white-space:nowrap">(Oct 2019 – Sep 2020)</span></div>
-<div><span style="color:var(--text)">Student Member</span>, MHRD Institute Innovation Council, SSET, Govt of India <span style="color:rgba(var(--text-rgb),.4);white-space:nowrap">(Dec 2018 – Jul 2019)</span></div>
+<h2 style="margin:0 0 22.4px;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:rgba(var(--text-rgb),.64)">Leadership &amp; volunteering</h2>
+<div style="display:grid;grid-template-columns:repeat(2,1fr);gap:10px 32px;font-size:14px;line-height:1.7;color:rgba(var(--text-rgb),.64)">
+<div><span style="color:var(--text)">Student Buddy</span>, Career Service Team, UWS <span style="color:rgba(var(--text-rgb),.64);white-space:nowrap">(Jan 2026 – Jul 2026)</span></div>
+<div><span style="color:var(--text)">Content Volunteer</span>, Renfrewshire Council, Paisley Christmas Lights On <span style="color:rgba(var(--text-rgb),.64);white-space:nowrap">(Dec 2025)</span></div>
+<div><span style="color:var(--text)">Media Team Coordinator</span>, KCYM Moozhikulam Forane <span style="color:rgba(var(--text-rgb),.64);white-space:nowrap">(Dec 2024 – Present)</span></div>
+<div><span style="color:var(--text)">Media Team Coordinator</span>, KCYM Ayroor Unit <span style="color:rgba(var(--text-rgb),.64);white-space:nowrap">(Aug 2023 – Dec 2025)</span></div>
+<div><span style="color:var(--text)">Media Team Member</span>, St. Antony's Church Ayroor <span style="color:rgba(var(--text-rgb),.64);white-space:nowrap">(Nov 2020 – Present)</span></div>
+<div><span style="color:var(--text)">Chairperson</span>, IEEE Student Branch, SSET <span style="color:rgba(var(--text-rgb),.64);white-space:nowrap">(Feb 2019 – Mar 2020)</span></div>
+<div><span style="color:var(--text)">Technical Head</span>, EXPLORA Association, ECE Dept, SSET <span style="color:rgba(var(--text-rgb),.64);white-space:nowrap">(Oct 2019 – Sep 2020)</span></div>
+<div><span style="color:var(--text)">Student Member</span>, MHRD Institute Innovation Council, SSET, Govt of India <span style="color:rgba(var(--text-rgb),.64);white-space:nowrap">(Dec 2018 – Jul 2019)</span></div>
 </div>
 </section>
 
 <section class="rv" style="padding:64px 44px;border-top:1px solid rgba(var(--text-rgb),.06)">
 <div style="display:grid;grid-template-columns:1fr 1fr;gap:56px">
 <div>
-<h6 style="margin:0 0 22.4px;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:rgba(var(--text-rgb),.4)">References</h6>
+<h2 style="margin:0 0 22.4px;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:rgba(var(--text-rgb),.64)">References</h2>
 <div style="display:flex;flex-direction:column;gap:14px;font-size:14.5px;color:rgba(var(--text-rgb),.65)">
 <div><span style="color:var(--text);font-weight:500">Theofilos Tzanidis</span><br>Senior Lecturer, University of the West of Scotland</div>
 <div><span style="color:var(--text);font-weight:500">Rong Li</span><br>Programme Leader, MSc Digital Marketing, University of the West of Scotland</div>
 </div>
 </div>
 <div>
-<h6 style="margin:0 0 22.4px;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:rgba(var(--text-rgb),.4)">Interests</h6>
+<h2 style="margin:0 0 22.4px;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:rgba(var(--text-rgb),.64)">Interests</h2>
 <div style="display:flex;flex-wrap:wrap;gap:10px">
 <span class="pill" style="text-transform:none">Photography</span><span class="pill" style="text-transform:none">Reading</span><span class="pill" style="text-transform:none">Listening to music</span><span class="pill" style="text-transform:none">Tech &amp; gadgets</span>
 </div>
@@ -243,9 +245,10 @@ a{color:inherit;text-decoration:none}
 </div>
 </section>
 
+</main>
 <div style="padding:48px 44px;border-top:1px solid rgba(var(--text-rgb),.08);display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:20px">
 <div><div style="font-size:26px;letter-spacing:-.025em;font-weight:500">Let's talk</div><a href="https://www.linkedin.com/in/jo11/" target="_blank" rel="noopener" style="font-size:15px;color:inherit;text-decoration:none">Connect on LinkedIn ↗</a></div>
-<div class="no-print" style="display:flex;gap:22.4px;font-size:13px;color:rgba(var(--text-rgb),.45)"><span>© 2026</span></div>
+<div class="no-print" style="display:flex;gap:22.4px;font-size:13px;color:rgba(var(--text-rgb),.64)"><span>© 2026</span></div>
 </div>
 
 </div>

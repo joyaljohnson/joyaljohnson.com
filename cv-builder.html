@@ -13,8 +13,8 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Carlito:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#0e0f16;--text:#e9e9ed;--muted:rgba(233,233,237,.66);--faint:rgba(233,233,237,.5);--card:#161826;--card-2:#1c1e2e;--line:rgba(233,233,237,.1);--line-strong:rgba(233,233,237,.2);--field:#10111a;--accent:#9184d9;--accent-soft:#d2cefd;--accent-rgb:145,132,217;--btn:#6553c2;--warn:#f0c674;--canvas:#0a0b11}
-:root[data-theme="light"]{--bg:#f6f5fb;--text:#1b1a22;--muted:rgba(27,26,34,.72);--faint:rgba(27,26,34,.58);--card:#ffffff;--card-2:#f3f2f9;--line:rgba(27,26,34,.1);--line-strong:rgba(27,26,34,.22);--field:#ffffff;--accent:#6d5cc4;--accent-soft:#54459e;--accent-rgb:109,92,196;--btn:#5a4ab3;--warn:#8a5a00;--canvas:#e9e7f2}
+:root{--bg:#0e0f16;--text:#e9e9ed;--muted:rgba(233,233,237,.66);--faint:rgba(233,233,237,.64);--card:#161826;--card-2:#1c1e2e;--line:rgba(233,233,237,.1);--line-strong:rgba(233,233,237,.2);--field:#10111a;--accent:#9184d9;--accent-soft:#d2cefd;--accent-rgb:145,132,217;--btn:#6553c2;--warn:#f0c674;--canvas:#0a0b11}
+:root[data-theme="light"]{--bg:#f6f5fb;--text:#1b1a22;--muted:rgba(27,26,34,.72);--faint:rgba(27,26,34,.66);--card:#ffffff;--card-2:#f3f2f9;--line:rgba(27,26,34,.1);--line-strong:rgba(27,26,34,.22);--field:#ffffff;--accent:#6d5cc4;--accent-soft:#54459e;--accent-rgb:109,92,196;--btn:#5a4ab3;--warn:#8a5a00;--canvas:#e9e7f2}
 h1,h2,h3{text-wrap:balance}p,li{text-wrap:pretty}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);font-family:Inter,system-ui,sans-serif;color:var(--text)}
@@ -67,7 +67,7 @@ header .brand{font-weight:500;font-size:15px;letter-spacing:-.01em;color:#e9e9ed
 .field label .opt{font-weight:400;color:var(--faint)}
 .field input,.field textarea{font:inherit;font-size:14.5px;color:var(--text);background:var(--field);border:1px solid var(--line-strong);border-radius:7px;padding:10px 12px;width:100%}
 .field textarea{resize:vertical;min-height:84px;line-height:1.5}
-.field input::placeholder,.field textarea::placeholder{color:var(--faint);opacity:.8}
+.field input::placeholder,.field textarea::placeholder{color:var(--faint);opacity:1}
 .hint{font-size:12.5px;line-height:1.45;color:var(--faint)}
 .warn{font-size:12.5px;line-height:1.45;color:var(--warn)}
 .warn:empty{display:none}
@@ -105,7 +105,7 @@ header .brand{font-weight:500;font-size:15px;letter-spacing:-.01em;color:#e9e9ed
 .p-bullet{position:relative;padding-left:36pt;margin-bottom:2pt!important}
 .p-bullet::before{content:"\25CF";position:absolute;left:18pt;font-size:7pt;top:.2em}
 .paper a{color:#0563c1}
-.empty-msg{color:#888;text-align:center;margin-top:40mm!important;font-family:Inter,system-ui,sans-serif;font-size:11pt}
+.empty-msg{color:#666;text-align:center;margin-top:40mm!important;font-family:Inter,system-ui,sans-serif;font-size:11pt}
 
 .checks{margin-top:14px;font-size:13px;line-height:1.55;color:var(--muted)}
 .checks summary{cursor:pointer;font-weight:500;color:var(--text)}

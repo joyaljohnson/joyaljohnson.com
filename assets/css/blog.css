@@ -1,7 +1,7 @@
 /* Shared stylesheet for /blog/ post pages */
 body{margin:0;background:#0e0f16;font-family:Inter,system-ui,sans-serif;color:#e9e9ed}
 a{color:#9184d9;text-underline-offset:3px}a:hover{color:#b5abfc}
-.wrap{max-width:760px;margin:0 auto;padding:0 24px}
+.wrap{max-width:600px;margin:0 auto;padding:0 24px}
 header{position:sticky;top:0;z-index:9;display:flex;align-items:center;justify-content:space-between;padding:16.8px 44px;background:rgba(22,24,38,.82);backdrop-filter:blur(14px);border-bottom:1px solid rgba(233,233,237,.08)}
 header a.back{color:rgba(233,233,237,.7);text-decoration:none;font-size:13.5px}
 header a.back:hover{color:#e9e9ed}
@@ -10,7 +10,7 @@ article{padding:64px 0 96px}
 .eyebrow{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#d2cefd;margin-bottom:18px}
 h1{margin:0 0 18px;font-size:36px;line-height:1.2;letter-spacing:-.03em;font-weight:500}
 @media (max-width:600px){ h1{font-size:26px} }
-.meta{font-size:13px;color:rgba(233,233,237,.45);margin-bottom:48px;padding-bottom:32px;border-bottom:1px solid rgba(233,233,237,.08)}
+.meta{font-size:13px;color:rgba(233,233,237,.64);margin-bottom:48px;padding-bottom:32px;border-bottom:1px solid rgba(233,233,237,.08)}
 .lede{font-size:19px;line-height:1.6;color:rgba(233,233,237,.8);margin:0 0 40px}
 h2{margin:48px 0 18px;font-size:26px;letter-spacing:-.02em;font-weight:500;color:#fff}
 h3{margin:32px 0 10px;font-size:18px;font-weight:500;color:#fff}
@@ -30,7 +30,7 @@ pre code{background:none;border:none;padding:0;color:#c9c6dd;font-size:13.5px;li
 .compare .weak,.compare .no,.compare .bad{padding:16px 18px;border-radius:8px;font-size:14.5px;line-height:1.6;background:rgba(233,80,80,.07);border:1px solid rgba(233,80,80,.25);color:rgba(233,233,237,.65)}
 .compare .better,.compare .yes,.compare .good,.compare .item{padding:16px 18px;border-radius:8px;font-size:14.5px;line-height:1.6;background:rgba(145,132,217,.09);border:1px solid rgba(145,132,217,.3);color:rgba(233,233,237,.85)}
 .compare .item{background:#1a1c2b;border-color:rgba(233,233,237,.12);color:rgba(233,233,237,.75)}
-.compare .tag{display:block;font:600 10.5px ui-monospace,Menlo,monospace;letter-spacing:.08em;text-transform:uppercase;margin-bottom:6px}
+.compare .tag{display:block;font:600 11.5px ui-monospace,Menlo,monospace;letter-spacing:.08em;text-transform:uppercase;margin-bottom:6px}
 .compare .weak .tag,.compare .no .tag,.compare .bad .tag{color:#e57373}
 .compare .better .tag,.compare .yes .tag,.compare .good .tag,.compare .item .tag{color:#d2cefd}
 .compare ul{margin:0;padding-left:18px}
@@ -40,7 +40,7 @@ pre code{background:none;border:none;padding:0;color:#c9c6dd;font-size:13.5px;li
 @media (max-width:600px){ .stat-row{grid-template-columns:1fr} }
 .stat{padding:20px;border-radius:10px;background:#1a1c2b;border:1px solid rgba(233,233,237,.1);text-align:center}
 .stat .num{font-size:22px;font-weight:500;color:#fff;letter-spacing:-.02em}
-.stat .label{font-size:12px;color:rgba(233,233,237,.5);margin-top:4px}
+.stat .label{font-size:12px;color:rgba(233,233,237,.64);margin-top:4px}
 
 /* Table */
 .table-wrap{overflow-x:auto;margin:0 0 32px;border-radius:10px;border:1px solid rgba(233,233,237,.1)}
@@ -58,7 +58,7 @@ td{color:rgba(233,233,237,.72)}
 /* Layer / step stack */
 .layer-stack{display:flex;flex-direction:column;gap:10px;margin:20px 0 24px}
 .layer{padding:16px 20px;border-radius:8px;background:#1a1c2b;border:1px solid rgba(233,233,237,.1);border-left:3px solid #9184d9}
-.layer .layer-num{font:600 10.5px ui-monospace,Menlo,monospace;letter-spacing:.08em;text-transform:uppercase;color:#d2cefd;margin-bottom:4px}
+.layer .layer-num{font:600 11.5px ui-monospace,Menlo,monospace;letter-spacing:.08em;text-transform:uppercase;color:#d2cefd;margin-bottom:4px}
 .layer p{margin:0;font-size:15px;color:rgba(233,233,237,.75)}
 
 /* Pillar/cluster box */
@@ -92,7 +92,7 @@ td{color:rgba(233,233,237,.72)}
 .cta a{display:inline-flex;font-size:14px;font-weight:500;color:#9184d9;border:1px solid #9184d9;border-radius:8px;padding:11.2px 22.4px;text-decoration:none}
 .cta a:hover{background:rgba(145,132,217,.14)}
 
-footer{padding:32px 44px;border-top:1px solid rgba(233,233,237,.08);text-align:center;font-size:12px;color:rgba(233,233,237,.4)}
+footer{padding:32px 44px;border-top:1px solid rgba(233,233,237,.08);text-align:center;font-size:12px;color:rgba(233,233,237,.64)}
 
 /* Even line breaks */
 h1,h2,h3,h4,h5,h6{text-wrap:balance}p,li,blockquote,figcaption{text-wrap:pretty}

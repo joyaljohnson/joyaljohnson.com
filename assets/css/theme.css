@@ -34,7 +34,7 @@
 :root[data-theme="light"] .post-date,
 :root[data-theme="light"] .stat .label,
 :root[data-theme="light"] .embed-card p,
-:root[data-theme="light"] footer{color:rgba(27,26,34,.5)}
+:root[data-theme="light"] footer{color:rgba(27,26,34,.64)}
 :root[data-theme="light"] .meta,
 :root[data-theme="light"] .post,
 :root[data-theme="light"] td,
@@ -82,6 +82,7 @@
 :root[data-theme="light"] .compare .better,
 :root[data-theme="light"] .compare .yes,
 :root[data-theme="light"] .compare .good{background:rgba(109,92,196,.08);border-color:rgba(109,92,196,.3);color:rgba(27,26,34,.85)}
+:root[data-theme="light"] .compare a{color:#54459e}
 :root[data-theme="light"] .compare .item{color:rgba(27,26,34,.8)}
 :root[data-theme="light"] .warning{background:rgba(214,130,40,.08);border-color:rgba(214,130,40,.35)}
 :root[data-theme="light"] .warning p,
