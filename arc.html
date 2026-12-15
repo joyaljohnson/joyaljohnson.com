@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="favicon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<script>try{if(localStorage.getItem('jj-theme')==='light')document.documentElement.setAttribute('data-theme','light')}catch(e){}</script>
+<title>A.R.C. – Apps, Resources &amp; Creations | Joyal Johnson</title>
+<meta name="description" content="Free apps, resources and things Joyal Johnson has built for anyone to use, starting with a free UK CV builder that exports Word and PDF.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+h1,h2,h3,h4,h5,h6{text-wrap:balance}p,li,blockquote,figcaption{text-wrap:pretty}
+body{margin:0;background:#0e0f16;font-family:Inter,system-ui,sans-serif;color:#e9e9ed}
+a{color:#9184d9;text-underline-offset:3px}a:hover{color:#b5abfc}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+header{position:sticky;top:0;z-index:9;display:flex;align-items:center;justify-content:space-between;padding:16.8px 44px;background:rgba(22,24,38,.82);backdrop-filter:blur(14px);border-bottom:1px solid rgba(233,233,237,.08)}
+@media (max-width:600px){ header{padding:14px 20px} }
+header a.back{color:rgba(233,233,237,.7);text-decoration:none;font-size:13.5px}
+header a.back:hover{color:#e9e9ed}
+header .brand{font-weight:500;font-size:15px;letter-spacing:-.01em;color:#e9e9ed;text-decoration:none}
+main{padding:64px 0 96px}
+h1{margin:0 0 6px;font-size:44px;line-height:1.1;letter-spacing:-.03em;font-weight:500}
+.full{margin:0 0 20px;font-size:19px;letter-spacing:-.01em;color:#d2cefd}
+@media (max-width:600px){ h1{font-size:34px} .full{font-size:17px} }
+.lede{font-size:17.5px;line-height:1.6;color:rgba(233,233,237,.72);margin:0 0 56px;max-width:620px}
+h2{margin:0 0 24px;font-size:22px;letter-spacing:-.02em;font-weight:500;color:#fff}
+
+.card{display:grid;grid-template-columns:1.1fr 1fr;border-radius:12px;background:#1a1c2b;border:1px solid rgba(233,233,237,.1);overflow:hidden;color:inherit;text-decoration:none;transition:border-color .2s ease}
+.card:hover,.card:focus-visible{border-color:rgba(145,132,217,.5)}
+.card:focus-visible{outline:2px solid #9184d9;outline-offset:3px}
+@media (max-width:760px){ .card{grid-template-columns:1fr} }
+.card .thumb{aspect-ratio:4/3;background:#232532;overflow:hidden}
+.card .thumb img{width:100%;height:100%;object-fit:cover;object-position:top;display:block;transition:transform .4s cubic-bezier(.2,.8,.2,1)}
+.card:hover .thumb img{transform:scale(1.03)}
+@media (prefers-reduced-motion:reduce){ .card .thumb img{transition:none} .card:hover .thumb img{transform:none} }
+.card .body{padding:32px 32px 34px;display:flex;flex-direction:column;justify-content:center}
+.card h3{margin:0 0 6px;font-size:22px;font-weight:500;letter-spacing:-.02em;color:#fff}
+.card .meta{margin:0 0 16px;font-size:13px;color:rgba(233,233,237,.64)}
+.card p{margin:0 0 14px;font-size:15px;line-height:1.6;color:rgba(233,233,237,.72)}
+.card ul{margin:0 0 24px;padding:0 0 0 18px;font-size:14px;line-height:1.7;color:rgba(233,233,237,.72)}
+.card .view{font-size:14px;font-weight:500;color:#9184d9}
+.card:hover .view{color:#b5abfc}
+.next{margin-top:40px;font-size:14px;color:rgba(233,233,237,.64)}
+
+footer{padding:32px 44px;border-top:1px solid rgba(233,233,237,.08);text-align:center;font-size:12px;color:rgba(233,233,237,.64)}
+</style>
+<link rel="stylesheet" href="assets/css/theme.css">
+<style>
+:root[data-theme="light"] .full{color:#54459e}
+:root[data-theme="light"] .card .meta,:root[data-theme="light"] .next{color:rgba(27,26,34,.64)}
+:root[data-theme="light"] .card ul{color:rgba(27,26,34,.75)}
+:root[data-theme="light"] .card .view{color:#54459e}
+</style>
+</head>
+<body>
+<header>
+  <a class="back" href="/">&larr; Home</a>
+  <div class="hdr-r"><a class="brand" href="/">Joyal Johnson</a><button type="button" id="theme-toggle" class="theme-btn" title="Toggle dark / light mode" aria-label="Toggle dark or light mode" aria-pressed="false"></button></div>
+</header>
+
+<div class="wrap">
+<main>
+  <h1>A.R.C.</h1>
+  <p class="full">Apps, Resources &amp; Creations</p>
+  <p class="lede">Free things I've built for anyone to use. No sign-ups, no paywalls, just tools that do one job well.</p>
+
+  <h2>Apps</h2>
+  <a class="card" href="/cv-builder">
+    <div class="thumb"><img src="assets/images/arc/cv-builder.jpg" alt="The CV builder: a form on the left and a live A4 preview of the CV on the right" width="800" height="600" loading="lazy"></div>
+    <div class="body">
+      <h3>Free UK CV builder</h3>
+      <p class="meta">App · Free · No sign-up</p>
+      <p>Fill in a form built on a UK CV template and download your CV as an editable Word file and a PDF.</p>
+      <ul>
+        <li>UK guidance beside every section</li>
+        <li>Live A4 preview with a page count</li>
+        <li>Your details never leave your device</li>
+      </ul>
+      <span class="view">Open the builder &rarr;</span>
+    </div>
+  </a>
+
+  <p class="next">More apps and resources will land here as I build them.</p>
+</main>
+</div>
+
+<footer>&copy; 2026 Joyal Johnson &middot; <a href="/">joyaljohnson.com</a></footer>
+<script src="assets/js/theme.js"></script>
+</body>
+</html>
