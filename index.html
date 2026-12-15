@@ -49,6 +49,8 @@ a{color:var(--accent);text-underline-offset:3px}a:hover{color:var(--accent-hover
 .sec-menu a.active{color:var(--text)}
 .sec-menu a::after{content:"";width:6px;height:6px;border-radius:50%;background:transparent;flex:none;transition:background .25s ease}
 .sec-menu a.active::after{background:var(--accent)}
+.sec-menu li.sep{height:1px;margin:5px 12px;background:rgba(var(--text-rgb),.1)}
+.sec-menu a.page::after{content:"\2197";width:auto;height:auto;background:none;font-size:11px;line-height:1;color:var(--accent)}
 @media (prefers-reduced-motion:reduce){ .sec-menu,.sec-menu li,.sec-chev{transition:none !important} }
 .sec-label{position:relative;height:20px;min-width:120px;overflow:hidden;font-size:13.5px;color:rgba(var(--text-rgb),.7);text-align:right}
 .sec-label span{position:absolute;right:0;top:0;line-height:20px;white-space:nowrap;transition:transform .45s cubic-bezier(.2,.7,.2,1),opacity .45s ease}
@@ -278,6 +280,11 @@ document.addEventListener('mousemove', function(e){
     });
     li.appendChild(a); menu.appendChild(li);
   });
+  var n = sections.length;
+  var sep = document.createElement('li'); sep.className = 'sep'; sep.setAttribute('role','separator'); sep.style.setProperty('--i', n); menu.appendChild(sep);
+  var li = document.createElement('li'); li.setAttribute('role','none'); li.style.setProperty('--i', n + 1);
+  var arc = document.createElement('a'); arc.href = '/arc'; arc.className = 'page'; arc.setAttribute('role','menuitem'); arc.textContent = 'A.R.C.';
+  li.appendChild(arc); menu.appendChild(li);
   var closeTimer = null;
   function setOpen(o){ clearTimeout(closeTimer); nav.classList.toggle('open', o); trigger.setAttribute('aria-expanded', String(o)); }
   var canHover = window.matchMedia('(hover: hover)').matches;
